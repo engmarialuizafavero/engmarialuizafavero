@@ -1,4 +1,4 @@
-# Olá, eu sou a Maria Luiza 👋
+# Olá, eu sou a Maria Luiza 
 
 Estudante de **Engenharia de Computação** na **UFGD** (2024 – previsão 2028/29), com interesse em desenvolvimento web, bancos de dados e inteligência artificial. Gosto de aprender, comunicar ideias e transformar problemas reais em soluções.
 
